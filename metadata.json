@@ -1,0 +1,6 @@
+{
+  "name": "Tideglass",
+  "description": "An interactive 3D miniature island diorama where typed weather and landscape ideas bring trees, lighthouses, boats, cottages, and dynamic skies to life in real time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
